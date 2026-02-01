@@ -1,4 +1,4 @@
-# INC: Shared Module Blast Radius - Design Failure
+# Shared Module Blast Radius - Design Failure
 
 **Severity:** SEV-2  
 **Service area:** Platform Infrastructure  
